@@ -91,5 +91,5 @@ pip install torch torchvision scikit-learn matplotlib numpy
 ## 🙌 Acknowledgements
 
 * [PyTorch](https://pytorch.org/)
-* [MNIST Dataset](http://yann.lecun.com/exdb/mnist/)
+* [MNIST Dataset](https://docs.pytorch.org/vision/0.22/datasets.html)
 
